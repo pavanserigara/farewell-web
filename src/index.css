@@ -1,0 +1,88 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Inter:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --font-serif: "Playfair Display", Georgia, serif;
+}
+
+/* Custom transitions and scroll behaviors */
+html {
+  scroll-behavior: smooth;
+  background-color: #fff9fa; /* Warm minimalist soft-pink linen light mode */
+  color: #271418;
+}
+
+/* Fluttering butterfly keyframes */
+@keyframes butterfly-wing-left {
+  0%, 100% { transform: rotateY(0deg) skewY(0deg); }
+  55% { transform: rotateY(76deg) skewY(-8deg); }
+}
+
+@keyframes butterfly-wing-right {
+  0%, 100% { transform: rotateY(0deg) skewY(0deg); }
+  55% { transform: rotateY(-76deg) skewY(8deg); }
+}
+
+@keyframes float-gentle {
+  0% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-15px) rotate(3deg); }
+  100% { transform: translateY(0px) rotate(0deg); }
+}
+
+@keyframes heart-pulse-cute {
+  0%, 100% { transform: scale(1); }
+  50% { transform: scale(1.15); }
+}
+
+.animate-wing-l {
+  transform-origin: right center;
+  animation: butterfly-wing-left 0.45s ease-in-out infinite alternate;
+}
+
+.animate-wing-r {
+  transform-origin: left center;
+  animation: butterfly-wing-right 0.45s ease-in-out infinite alternate;
+}
+
+.animate-float-cute {
+  animation: float-gentle 5s ease-in-out infinite;
+}
+
+.animate-heart-pulse {
+  animation: heart-pulse-cute 2s ease-in-out infinite;
+}
+
+/* Hide standard scrollbars for extremely high cinematic immersive aesthetics on desktop, styling minimal cute scroll tracks */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: #fff9fa;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #fbcfe8;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #ec4899;
+}
+
+/* Simulated chalk writing texture for labels */
+.chalk-font {
+  font-family: var(--font-serif);
+  letter-spacing: 0.05em;
+  text-shadow: 0 0 1px rgba(255, 255, 255, 0.2);
+}
+
+/* Smooth long prose styling classes */
+.long-text {
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}

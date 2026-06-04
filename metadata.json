@@ -1,0 +1,6 @@
+{
+  "name": "Lecturer Farewell Tribute",
+  "description": "An immersive, interactive, storytelling farewell and thank you tribute website dedicated to our esteemed lecturers.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
